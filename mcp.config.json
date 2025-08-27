@@ -1,0 +1,24 @@
+{
+  "servers": {
+    "exa": {
+      "type": "http",
+      "url": "auto:exa"
+    },
+    "ref": {
+      "type": "http",
+      "url": "auto:ref"
+    },
+    "semgrep": {
+      "type": "http",
+      "url": "https://mcp.semgrep.ai/mcp"
+    },
+    "playwright": {
+      "type": "sse",
+      "url": "http://localhost:8765/sse"
+    },
+    "pieces": {
+      "type": "sse",
+      "url": "env:PIECES_SSE_URL"
+    }
+  }
+}

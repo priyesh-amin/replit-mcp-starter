@@ -1,0 +1,20 @@
+{
+  "name": "replit-mcp-starter",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "serve:playwright": "npx @playwright/mcp@latest --headless --no-sandbox --port 8765",
+    "dev:with-playwright": "concurrently -k \"npm:serve:playwright\" \"npm:dev\""
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.1",
+    "typescript": "^5.5.4",
+    "concurrently": "^9.1.0"
+  }
+}
